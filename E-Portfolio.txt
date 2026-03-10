@@ -1,0 +1,1329 @@
+<!DOCTYPE html>
+<html>
+    <head><title>E Portfolio</title>
+    <style type="text/css">
+      	* {margin: 0;padding:0;box-sizing:border-box;scroll-behavior:smooth;align:center;}
+		
+		body {font-family:'Bookman Old Style',sans-serif;color:white;background-color:black;}
+		
+		header {position: fixed;top:0;width:100%;background:#222;color:#fff;display:flex;justify-content:space-between;align:center;padding:1rem 2rem;z-index:1000;}
+		
+		header h1 {font-size:1.5rem;}
+		
+		nav a {color:white;text-decoration:none;margin-left:20px;transition:color 0.3s ease;}
+		
+		nav a:hover {color: #00adb5;}
+		
+		section {padding: 100px 20px;max-width: 1100px;margin: auto;}
+		
+		 #home {
+      display: flex;
+      align: center;
+      justify-content: space-between;
+      min-height: 100vh;
+    }
+
+    #Home img {
+      width: 45%;
+      border-radius: 10px;
+    }
+
+    #Home .intro {
+      width: 100%;
+    }
+
+    #Home h2 {
+      font-size: 2.5rem;
+      color: #00adb5;
+    }
+
+    #Home p {
+      margin: 1rem 0;
+      line-height: 1.6;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #00adb5;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 25px;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #007f86;
+    }
+	
+		#ICT .ict-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    
+	
+	#AP .ap-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+
+
+    </style>
+    </head>
+    <body>
+	<header>
+      <h1>E-Portfolio </h1>
+	  <nav>
+		<a href="#Home"> Personal Space </a>
+		<a href="#Quarter 2"> Quarter 2 </a>
+		<a href="#ICT"> ICT </a>
+		<a href="#AP"> AP </a>
+		<a href="#Quarter 4"> Quarter 4 </a>
+	  </nav>
+	</header>
+		<section id="Home">
+			<div class="intro">
+				<h2> Hello, I'm Vince Raphael V. Musngi </h2>
+				<p> Again, I'm Vince Raphael V. Musngi, 13 Years old, Born in November 21, 2011, and I love to play games and eat food </p>
+					<img src="boracay.JPG">
+					<img src="boracay0.JPG">
+				<h2> Friends </h2>
+				<p> A pictures of me and my friends </p>
+					<img src="bleepbloopbros.JPG">
+				<h2> Family </h2>
+				<p> A picture and video of me and my family </p>
+				<img src="Family.JPG"> 
+				<br>
+				<video width="500" height="320" controls>
+					<source src="fambithday.MP4" type="video/mp4">
+				</video> 
+			</div>
+		</section>
+	<section id="Quarter 2">
+		<section id="ICT">
+			<h2> Quarter 2 TLE-ICT </h2>
+			<div>
+					<h2 align="center"> Lesson 1 </h3>
+					<ul>
+						<li> CSS (Cascading Style Sheets) is a language used to style web pages, separating content from design, making them easier to maintain and more attractive.</li> 
+						<li> It separates content from design, improving accessibility and responsiveness. </li>
+						<li> A webpage has three layers: content, presentation, and behavior. </li>
+						<li> The content layer defines and layouts text, images, animations, sounds, and videos using tags.</li>
+						<li> The presentation layer defines how people see the page in a browser, ensuring text can be zoomed without making the site unusable. </li>
+						<li> The behavior layer ensures real-time interaction with the web page, making it easy to use. CSS offers benefits such as time savings, easy maintenance, and visual appeal. It also allows for faster downloads, faster page loading, multiple link tags, better design flexibility, and easier maintenance and updating.</li>
+					</ul>
+					<p> I learned the 3 layers of a webpage and what CSS is </p>
+					
+					<br>
+					<br>
+					
+					<h2> Lesson 2 </h3>
+					<p> CSS is a set of instructions for web browsers to display various elements on a webpage. 
+					It consists of three types: External Style Sheets, Embedded Style Sheets, and Inline Style Sheets. 
+					<ol>
+						<li> External Style Sheets are the most global and allow for consistent styles across pages. </li>
+						<li> Embedded Style Sheets are used for creating document-wide style rules and are placed within an HTML document in the head tag. </li>
+						<li> Inline Style Sheets are used for isolated changes to a headline, paragraph, picture, or other element. </li>
+					</ol>
+					CSS code should always be enclosed in HTML comments to prevent browsers from seeing the CSS code. <br>
+					The style attribute is used to define the style for a single element within an HTML document. <br>
+					<ul>
+						<li> Inline styles are placed within the head part of the HTML file </li>
+						<li> Embedded styles are defined by the container tag style and placed within the HTML file. Embedded styles are document-wide styles, affecting all paragraphs in the web page. 
+					</ul>
+					Linked style sheets, or linked styles, are made outside the HTML file and are linked via the link tag. These styles do not contain any HTML code but only style rules. <br>
+					A CSS file (filename.css) is a style sheet that does not contain anything but the styles and needs to be linked. Creating an external CSS file is simple: open a blank document in Notepad, type the desired style, and click on the 'Add' button. This will create a style sheet that can be modified by changing one CSS file. </p>
+				<p> I learned the 3 types of style sheets, that being external, embedded and inline </p>
+				<br>
+				<br>
+				<h2> Lesson 3 </h3>
+					<img src="l3(2).JPG" width="500" height="320">
+					<img src="l3(1).JPG" width="500" height="320">
+				<br>
+					<img src="l3(11).JPG" width="500" height="320">
+					<img src="l3(22).JPG" width="500" height="320">
+				<br>
+					<img src="l3(333).JPG" width="500" height="320">
+					<img src="l3(444).JPG" width="500" height="320">
+				<br>
+					<img src="l3(0).JPG" width="500" height="320">
+					<img src="l3(01).JPG" width="500" height="320">
+				<br>
+					<img src="l3(55555).JPG" width="500" height="320">
+					<img src="l3(543236).JPG" width="500" height="320">
+				<br>
+					<img src="l3(02).JPG" width="500" height="320">
+					<img src="l3(03).JPG" width="500" height="320">
+				<br>
+					<img src="l3(04).JPG: width="500" height="320">
+					<img src="l3(05).JPG" width="500" height="320"> 
+				<br>
+					<img src="l3(06).JPG" width="500" height="320">
+					<img src="l3(07).JPG" width="500" height="320">
+				<br>	
+				<br>
+				<h2> Lesson 4 </h3>
+					<img src="l4(0).JPG" width="500" height="320">
+					<img src="l4(1).JPG" width="500" height="320"> 
+				<br>
+					<img src="l4(2).JPG" width="500" height="320">
+					<img src="l4(3).JPG" width="500" height="320">
+				<br>
+					<img src="l4(4).JPG" width="500" height="320">
+					<img src="l4(5).JPG" width="500" height="320">
+				<br>
+					<img src="l4(6).JPG" width="500" height="320">
+					<img src="l4(7).JPG" width="500" height="320"> 
+				<br>
+					<img src="l4(8).JPG" width="500" height="320">
+					<img src="l4(9).JPG" width="500" height="320">
+				<p> I learned more about styling/designing my web page and more about CSS </p>
+				<br>
+				<br>
+				
+				<h2> Lesson 5 </h3>
+					<img src="l5(1).JPG" width="500" height="320">
+					<img src="l5(2).JPG" width="500" height="320">
+				<br>
+					<img src="l5(3).JPG" width="500" height="320">
+					<img src="l5(4).JPG" width="500" height="320">
+				<br>
+					<img src="l5(5).JPG" width="500" height="320">
+					<img src="l5(6).JPG" width="500" height="320">
+				<br>
+					<img src="l5(7).JPG" width="500" height="320">
+					<img src="l5(8).JPG" width="500" height="320">
+				<br>
+					<img src="l5(9).JPG" width="500" height="320">
+					<img src="l5(0).JPG" width="500" height="320">
+				<p> I learned the different types of selectors like group selector, id selector, etc.
+				<br>
+				<br>
+				
+				<h2> Lesson 6 </h3>
+					<img src="l6(1).JPG" width="500" height="320">
+					<img src="l6(2).JPG" width="500" height="320">
+				<br>
+					<img src="l6(3).JPG" width="500" height="320">
+					<img src="l6(4).JPG" width="500" height="320">
+				<br>
+					<img src="l6(5).JPG" width="500" height="320">
+					<img src="l6(6).JPG" width="500" height="320">
+				<br>
+					<img src="l6(7).JPG" width="500" height="320">
+					<img src="l6(8).JPG" width="500" height="320">
+				<p> I learned how to set dimensions, pseudo-classes, and links </p>
+					
+				<h2> Activities </h2>
+				<h3> Buwan Ng Wika </h3>
+					<img src="bnw.JPG" width="500" height="320">
+					<img src="bigpic.JPG" width="500" height="320">
+				<ul>
+					<li> The most important thing I learned is that each of us love our country very very much. </li>
+					<li> I can apply this to real life situations in cases where our love and loyalty for our country is being tested. </li>
+					<li> I actively participated in Buwan ng Wika because in the Filipino Subject, me and my classmates had eliminations to see who would represent our classroom </li>
+					<li> If I were to explain Buwan ng Wika to a classmate, it would be something simple like "Buwan ng Wika is a celebration that makes us feel proud of our cultural heritage" </li>
+					<li> It is important to have an event per subject because each event encourages us to be active </li>
+				</ul>
+				<br>
+				<br>
+				<h3> Intrams </h3>
+					<img src="itran.JPG" width="500" height="320">
+					<img src="intramz.JPG" width="500" height="320">
+					<video width="500" height="320" controls>
+						<source src="bas.MP4" type="video/mp4">
+					</video>
+				<ul>
+					<li>The most important thing I learned is that it really is possible to have fun despite the pressure of studying </li>
+					<li> I can apply this to real-life situations when we are overwhelemed in our daily lives, especially in our jobs </li>
+					<li> I was sick when this happened, so I couldn't watch or participate in it </li>
+					<li> If I were to explain Intrams to a classmate, it would be "Intrams is where fun happens despite studying" </li>
+					<li> It is important to have an event per subject because it lets us have fun while we study </li>
+				</ul>
+				<br>
+				<br>
+				<h3> Science Month </h3>
+					<img src="ene.JPG" width="500" height="320">
+					<img src="sci.JPG" width="500" height="320">
+				<ul>
+					<li> The most important thing I learned is that collaboration and active participation can go a really long way especially in long projects </li>
+					<li> I can apply this to real-life situations when we are given numerous projects that require our full attention, collaboration, and participation </li>
+					<li> I actively participated in Science Month by helping in the WINS Corner </li>
+					<li> If I were to explain Science Month to a classmate, "Science Month is where we all really have to participate on" </li>
+					<li> It is important to have an event per subject because it lets us expand our knowledge on that given subject or event </li>
+				</ul>
+				<br>
+				<br>
+				<h3> AP Month </h3>
+				<video width="500" height="320" controls>
+					<source src="ap.MP4" type="video/mp4">
+				</video>
+				<p> AP month has not started so my answers will be based off the video </p>
+				<ul>
+					<li> The most important thing I learned is that there are conflicts that have a big possibility to reach us at any given point </li>
+					<li> I can apply this to real-life situations to understand what the Philippines and the Filipinos are fighting for </li>
+					<li> I actively participated in this event because me and my classmates attended a talk about the West Philippine Sea issues </li>
+					<li> If I were to explain this event to a classmate, "As per the Philippine policy, the West Philippine Sea is in our area of responsibility but China claims its theirs </li>
+					<li> It is important to have an event per subject because it raises awareness of the issues going on in our country </li>
+				</ul>
+				<br>
+				<br>
+				<h3> Teacher's Day </h3>
+					<img src="teach.JPG" width="500" height="320">
+					<img src="ers.JPG" width="500" height="320">
+				<ul>
+					<li> The most important thing I learned is that teachers are one of the most important people when it comes to academics, and we should celebrate our events with them </li>
+					<li> I can apply this to real-life situations to invite everyone to celebrate this certain event with us </li>
+					<li> I actively participated in this event because I was the one who brought the laptop to use and to present the presentation made by the officers </li>
+					<li> If I were to explain Teacher's day to a classmate, "Teacher's day is a celebration for teachers being our.. teachers!"
+					<li> It is important to have an event per subject because it lets us celebrate with those close to us </li>
+				</ul>
+			</div>
+		</section>
+		
+		<section id="AP">
+			<div>
+				<h2> Quarter 2 AP </h2>
+				<h3> Lesson 1:Demand </h3>
+					<ul>  
+						<li> Demand - kakayahan & kagustuhan g tao na makamit at bilhin ang isang produkto o serbisyo ang nagtatakda ng kanyang pangangailangan at kagustuhan </li>
+						<li> Batas ng Demand - pag tataas ang presyo, bababa ang dami ng gusto at kayang bilhin. Pag bababa ang presyo, tataas ang dami ng gusto at kayang bilhin </li>
+						<li> Ceteris Paribus - ang presyo lamang ang salik na nakaaapekto sa pagbabago ng quantity demanded habang ang ibang salik ay hindi naaapekto </li>
+						<li> May inverse na ugnayan sa presyo & quantity demanded dahil may substation effect na kapag tumaas ang presyo, hahanap ng mas mura ang mamimili at ang Incore effect kung saan mas marami ang halaga ng kinikita kapag mas mababa ang presyo </li>
+						<li> Matematikong Pormula: Demand = Kagustuhan + Kakayahan </li>
+						<li> Demandnd Function: Qd = a - bP  </li>
+						<li> Demand Schedule - tsart na nagpapakita ng bilang ng mga kalakal o serbisyo na hinihiling a mga tiyak na presyo, ito rin ay nagpapakita ng mga kalakal at halaga ng mga kalakal na nais bayaran ng mga mamimili sa kanila sa presyo na iyon </li>
+						<li> Demand Curve - nagpapakita ng negatibong produkto relasyon ng presyo ng isang produkto at ang bilang ng produktong handing bilhin ng mamimili </li>
+					</ul>
+					<p> Salik na nakakaapekto sa Demand: </p>
+					<ol>
+						<li> 1. Kita 
+						<li> 2. Populasyon
+						<li> 3. Panlasa
+						<li> 4. Presyo (Complementary - dalawa ang kailangan para maging satisfied, at substitute - pamalit)
+						<li> 5. Inaasahan ng mga mamimili sa presyo sa hinaharap
+						<li> 6. Okasyon
+						<li> 7. Panahon o Klima
+					</ol>
+						<img src="appic.JPG" width="500" height="320">
+						<img src="app2.JPG" width="500" height="320">
+				<h3> Lesson 2:Supply </h3>
+					<ul>
+						<li> Supply - dami ng produkto o serbisyo na gusting ibenta </li>
+						<li> Batas ng Supply - pag tataas ang presyo, tataas ang dammi ng gusto at kayang ibenta. Pag bababa ang presyo, bababa rin ang dami ng gusto at kayang ibenta </li>
+						<li> Matematikong Pormula: Supply = Pagnanais + Kakayahan </li>
+						<li> Supply Function: Qs = -a + bP </li>
+						<li> Supply Curve - paglipat sa kanan ay pagtaas ng supply, at ang paglipat sa kaliwa ay pagbaba ng supply </li>
+						<li> Supply Schedule - nagpapakita ng dami ng produkto na gusting gawin ng produsyer </li>
+					</ul>
+					<p> Salik na nakakaapekto sa Suply </p>
+					<ol>
+						<li> 1. Pagbabago sa teknolohiya</li>
+						<li> 2. Pagbabago sa halaga ng mga salik ng produksyon</li>
+						<li> 3. Pagbabago sa bilang ng mga nagtitinda</li>
+						<li> 4. Pagbabago sa presyo ng kaugnay na produkto (Complementary at Substitute Products)</li>
+						<li> 5. Ekspektasyon ng presyo</li>
+						<li> 6. Okasyon o Tradisyon</li>
+						<li> 7. Panahon o Klima</li>
+						<li> 8. Kalamidad</li>
+						<li> 9. Dami ng pagkasira o pagbulok ng isang produkto</li>
+						<li> 10. Tulong mula a pamahalaan o subsidiya</li>
+					</ol>
+						<img src="ap3.JPG" width="500" height="320">
+						<img src="ap4.JPG" width="500" height="320">
+				<h3> Lesson 3:Price Elasticity </h3>
+					<ul> 
+						<li> Elastisidad ng Demand at Supply
+						<li> Elastisidad - pamamaraan upang masukat ang pagtugon ng mga mamimili at nagtitinda sa pagbabago ng presyo
+						<li> Elastisidad ng Demand (Ed) - pagtugon ng mamimili
+						<li> Elastisidad ng Supply (Es) - pagtugon ng nagtitinda
+					</ul>
+					<p> Mga Uri </p>
+					<ol>
+						<li> Elastic (greater than 1) - mas Malaki ang nagging bahagdan ng pagtugon ng Qd o Qs kaysa sa bahagdan ng pagbabago ng presyo, produktong maraming kapalit o kahalili </li>
+						<li> Di-Elastic (less than 1) - mas maliit ang nagging bahagdan ng pagtugon ng Qd o Qs kaysa sa bahagdan ng pagbabago ng presyo, produktong halos walang kapalit o kahalili </li>
+						<li> Unitary (equal to 1) - pareho ang bahagdan sa presyo sa bahagdan ng pagbabago ng Qd o Qs </li>
+						<li> Ganap na Elastic (∞) - pagbabago sa presyo ay madudulot ng infinite na pagbabago sa Qd o Qs </li>
+						<li> Ganap na Di-Elastic (0) - Qd o Qs ay hindi tumutugon a pagbabago ng presyo </li>
+					</ol>
+						<img src="pa.JPG" width="500" height="320">
+						<img src="pa1.JPG" width="500" height="320">
+				<h3> Lesson 4:Market Equilibrium </h3>
+					<ul>
+						<li> Equilibrium - supply at demand ay equal </li>
+						<li> Disequilibrium - supply at demant ay hindi equal </li>
+						<li> Equilibrium Price - pinagkasunduang presyo </li>
+						<li> Equilibrium Quantity - pinagkasunduang dami ng produkto </li>
+						<li> Surplus - mataas ang presyo, mababa ang demand, at mataas ang supply </li>
+						<li> Shortage - mababa ang presyo, mataas ang demand, at mababa ang supply </li>
+					</ul>
+						<img src="equi.JPG" width="500" height="320">
+						<img src="pit.JPG" width="500" height="320">
+				<h3> Lesson 5:Estraktura ng Pamilihan </h3>
+					<ul>
+						<li> Pamilihan - lugar kung saan makakamit ang konsyumer ang kanyang pangangailangan at gusto </li>
+						<li> Uri: Lokal, Panrehiyon, Pambansa, Pandaigdigan </li>
+						<li> Estraktura: Ganap na Kompetisyon - Maraming konsyumer at prodyuser, price takers, walang kontrol sa presyo, at Di-Ganap na Kompetisyon - Indibidwal na may kontrol sa presyo </li>
+					</ul>
+					<p> Di-Ganap na Kompetisyon </p>
+					<ul> 
+						<li> Monopolyo - iisang prodyuser, walang kapalit, price maker 
+						<li> Oligopoly – Ilang prodyuser, may kontrol sa presyo, advertising intensive
+						<li> Monopolistic Competition – Katamtamang dami ng prodyuser, may advertising, may kaunting kontrol sa presyo
+						<li> Monopsony – Iisang konsyumer, maraming prodyuser, may impluwensya sa presyo
+					</ul>	
+						<img src="ms.JPG" width="500" height="320">
+				<h3> Lesson 6:Bahaging Ginagampanan ng Pamahalaan sa Regulasyon ng mga Gawaing Pangkabuhayan</h3>
+					<ul>
+						<li> Price control - paglimit ng produsyer, nakabase sa Republic Act 7581 o Price Control Act kung saan ito ay ang pagkontrol sa presyo ng mga bilihin </li>
+						<li> National Price Coordination Council - mabantayan ang presyo </li>
+						<li> Price Ceiling - Pinakamataas na presyo </li>
+						<li> Price Freeze - ipinagbabawal ang pagtaas ng presyo ng pangunahing bilihin o serbisyo </li> 
+					</ul>
+					<p> Magandang Epekto </p>
+					<ol>
+						<li> Napapapanatili ang abot-kayang presyo </li>
+						<li> Naipagtatanggol ang kapakanan ng mahirap </li>
+						<li> Napapanatali ang katatagan ng presyo </li>
+					</ol>
+					<p> Masamang Epekto </p>
+					<ol> 
+						<li> Maaaring magkulang ang supply </li>
+						<li> Maaaring mawala ng gana ang mga produsyer na nagtitinda </li>
+						<li> Maaaring Magkaroon ng ilegal na bintahan </li>
+					</ol>
+					<ul>
+						<li> Price Support - upang tulungan ang produsyer </li>
+						<li> Floor Price - pinakamababa na presyo </li>
+					</ul>
+						<img src="er.JPG" width="500" height="320">
+						<img src="uhm.JPG" width="500" height="320">
+			</div>
+		</section>
+	</section>
+	<section id="Quarter 4">
+		<section id="ICT">
+			<h2> 3+ Browser Outputs of Quarter 3 TLE-ICT </h2>
+				<h3> Lesson 2 </h3>
+					<img src="CSS Code 1.JPG" width="500" height="320">
+					<img src="Html Code 1.JPG" width="500" height="320">
+					<img src="FO 1.JPG" width="500" height="320">
+				<h3> Lesson 3 </h3>
+					<img src="Html Code 2.JPG" width="500" height="320">
+					<img src="FO 2.JPG" width="500" height="320">
+				<h3> Lesson 4 </h3>
+					<img src="Html Code 3.JPG" width="500" height="320">
+					<img src="FO 3.JPG" width="500" height="320">
+		</section>
+		<section id="ICT">
+			<h2> Quarter 3-4 TLE-ICT </h2>
+			<div>
+				<h3> Quarter 3 </h3>
+					<h4> Lesson 1 </h4>
+						<p> Typography - styling and arrangement of text on a web page using Cascading Style Sheets (CSS). It encompasses all the properties and techniques used to control how text
+							appears to the user, ensuring legibility, readability, and visual appeal. </p>
+					<h5> Key Aspects: Font Properties </h5>
+					<ol>
+						<li> font-family - specifies the typeface (example: Arial, Times New Roman) </li>
+						<ul> 
+							<li> When using multiple values, the font-family list of font families defines the priority in which the browser should choose the font family. </li>
+							<li> The browser will look for each family on the users computer and in any @font-face resource. </li>
+							<li> The list is prioritized from left-right: it will use the first value if its available, or go to the next one, until the end of the list is reached. The default font family is defined by the browser preferences. </li>
+							<li> Syntax: font-family:"Source Sans Pro","Arial","Sans-Serif"; </li>
+							<li> Values: Any typeface </li>
+						</ul>
+						<li> font-size - sets the size of the text </li>
+						<ul>
+							<li> Syntax: font-size:12px, font-size:12pt, font-size:50%, font-size:medium </li>
+							<li> Values: normal, xx-small, x-small, small, medium, large, x-large, xx-large, any number followed by px (size in pixels), pt (size in points) or % (percent) </li>
+						</ul>
+						<li> font-weight - defines the weight, boldness or thickness of the text or character </li>
+						<ul>
+							<li> Syntax: font-weight:bold, font-weight:200 </li>
+							<li> Values: normal, bold, bolder, lighter, any number from 100-900 </li>
+						</ul>
+						<ol> 
+							<li> 100 is thin </li>
+							<li> 200 is Extra Light </li>
+							<li> 300 is Light </li>
+							<li> 400 is Normal </li>
+							<li> 500 is Medium </li>
+							<li> 600 is Semi Bold </li>
+							<li> 700 is Bold </li>
+							<li> 800 is Extra Bold </li>
+							<li> 900 is Ultra Bold </li>
+						</ol>-
+						<li> font-style - controls where the text is normal, italic, or oblique </li>
+						<ul>
+							<li> Syntax: font-style:italic </li>
+							<li> Values: italic, oblique, normal </li>
+						</ul>
+						<li> font-variant - defines which glyph to use for each letter. Used to do small-caps or other variations. Glyph refers to the specific visual representation of a character
+						or a symbol within a font </li>
+						<ul>
+							<li> Syntax: font-variant:normal, font-variant:small-caps </li>
+							<li> Values: normal, small-caps </li>
+						</ul>
+					</ol>
+					<h5> Key Aspects: Text Properties </h5>
+					<ol>
+						<li> line-height - adjusts the vertical space between lines of text, indicates the line spacing taken up by each line </li>
+						<ul>
+							<li> Syntax: line-height:2px </li>
+							<li> Values: normal, any number followed by px (size in pixels) </li>
+						</ul>
+						<li> text-align - specifies the horizontal alignment of text (left, right, center, justify). Defines how the text content of the element is horizontally aligned </li>
+						<ul>
+							<li> Syntax: text-align:justify </li>
+							<li> Values: left, right, center, justify, </li>
+						</ul>
+						<li> text-indent - indents the first line of a text block </li>
+						<ul>
+							<li> Syntax: text-indent:25px </li>
+							<li> Values: length, percentage </li>
+						</ul>
+						<li> color - specifies the text color </li>
+						<ul>
+							<li> Syntax: color:violet </li>
+							<li> Values: any color names, hexadecimal color codes </li>
+						</ul>
+						<li> white-space - defines how the elements white space is handled </li>
+						<ul>
+							<li> Syntax: white-space:normal </li>
+							<li> Values: normal, nowrap, pre, pre-wrap, pre-line </li>
+						</ul>
+						<ol> 
+							<li> normal - Sequences of spaces are combined into one. Line breaks are ignored. The text content is wrapped </li>
+							<li> nowrap - Sequences of spaces are combined into one. Line breaks are ignored. The text content is not wrapped and remains on a single line </li>
+							<li> pre - The white space is exactly preserved. Sequences of spaces are preserved. Lines break only on new lines and &lt;br&gt; </li>
+							<li> pre-wrap - The white space is mostly preserved. Sequences of spaces are preserved. Lines break on new lines, &lt;br&gt; , but also when reaching the end of the element </li>
+							<li> pre-line - Only new lines are preserved. Sequences of spaces are combined into one. Lines break on new lines, &lt;br&gt; , but also when reaching the end of the element </li>
+						</ol>
+						<li> word-spacing - defines the spacing between words of a block of text </li>
+						<ul>
+							<li> Syntax: word-spacing:normal </li>
+							<li> Values: normal, any number followed by px (size in pixels) </li>
+						</ul>
+						<li> word-break - defines how words should break when reaching the end of a line </li>
+						<ul>
+							<li> Syntax: word-break:normal </li>
+							<li> Values: normal, break-all </li>
+						</ul>
+					</ol>
+					<h5> Key Aspects: Text Decoration and Transformation </h5>
+					<ol>
+						<li> text-decoration - indicates the decoration applied. Adds lines to text (underline, overline, line-through) </li>
+						<ul>
+							<li> Syntax: text-decoration:underline </li>
+							<li> Values: none, underline, overline, line-through, blink, sub, super </li>
+						</ul>
+						<li> text-transformation - indicates the case of the text, changes the capitalization of text </li>
+						<ul> 
+							<li> Syntax: text-transform:lowercase </li>
+							<li> Values: none, capitalize, uppercase, lowercase </li>
+						</ul>
+						<li> text-shadow - defines the shadow of the text content </li>
+						<ul>
+							<li> Syntax: text-shadow:none (text content has no shadow), text-shadow:2px,6px (the first is the horizontal offset, the second is the vertical offset), text-shadow:2px,6px,red (you can define a color as the last value </li>
+							<li> Values: none, you can use color names, hexadecimal </li>
+						</ul>
+						<p> The shadow color will be inherited from the text color. </p>
+						<p> As with color, you can use color names, hexadecimal </p>
+					<h4> Lesson 2 </h4>
+					<p> Formatting Text with CSS </p>
+					<ul>
+						<li> Creating a Bold Text </li>
+						<li> Creating an Italic Text </li>
+						<li> Indenting Text </li>
+						<li> Changing the Font </li>
+						<li> Changing the Font Size </li>
+						<li> Changing Text Alignment </li>
+						<li> Changing Line Spacing </li>
+						<li> Changing Color of Text </li>
+						<li> Adding Background Color to a Text </li>
+					</ul>
+						<p> Indenting Text - the first line of paragraph can be indented by using the text-indent property in CSS. Measurement of the indention can be in px, mm, cm, in, pt, pc, ex or em, and in % </p>
+							<br>
+						<p> Changing the Text Case - change the text case by using the text-transform property in CSS. Text case can be specified as capitalize, uppercase, lowercase and none </p>
+							<br>
+						<p> Changing Line Spacing - change the line spacing using the line-height propery in CSS </p>
+							<br>
+						<p> Adding Background Color to a Text - add a color behind a text without chganing the pages background by using the background property in CSS </p>
+					<h4> Lesson 3 </h4>
+						<p> Box Model - to understand layout using CSS, you have to use the box model where each element on a apage exists in its own box wherein each box aligns with other boxes on the page. Consists of margins, borders, padding and the actual content </p>
+						<p> CSS allows you to: </p>
+						<ul>
+							<li> Control the dimension of the box using the height and width properties </li>
+							<li> Define boxes for your content using the block level tags like &lt;p&gt; , &lt;h1&gt; , &lt;table&gt;  and the generic block level tag &lt;div&gt; which is placed around other tags to organize the contents' layouts
+						</ul>
+						<p> Elemental Positioning - position property allows placing an object or element precisely on a page. THere are 4 position schemes that you can use: static, relative, absolute, and fixed. The position can also follow or inherit the specified position of the body
+						<p> CSS Position Property </p>
+						<ul>
+							<li> static - the default or normal position of an object if one would not specify a position </li>
+							<li> relative - the position of the box relative to where the default or normal position of an object </li>
+							<li> absolute - the position is defined by the values where the position of the element would be from the specified reference point. Ex. from the left, from the top </li>
+							<li> fixed - the same as the absolute position, the only difference is that the object is "fixed" and will not move with the scroll action of the page </li>
+						</ul>
+						<p> Offset </p>
+						<ul>
+							<li> Allows you to set up the distance of the specified element from another element. This will allow you to place contents of your page in a precise position within the browser window </li>
+							<li> Works together with the position property </li>
+							<li> Before you can use an offset property, you have to set up the position property first </li>
+						</ul>
+						<p> CSS Offset Property </p> 
+						<ul>
+							<li> Property - top:, Value - &lt;value&gt;  - sets how far the box's top content is offset from another element which may be the edge of the page </li>
+							<li> Property - right:, Value - &lt;value&gt; - sets how far the box's right content is offset from another element </li>
+							<li> Property - bottom:, Value - &lt;value&gt; - sets how far the box's bottom content is offset from another element </li>
+							<li> Property - left; Value - &lt;value&gt; - sets how far the box's left content is offset from another element </li>
+						</ul>
+						<p> Using the position and offset property, on can actually create a table purely in CSS even without using HTML table set up commands </p>
+						<p> Float - allows you to control where a specified block element will be located or placed on th epage and where the other elements will be positions in relation to the said block. When using the float property, it is important to set the width of the block for better control of the float </p>
+						<p> CSS Float Property </p>
+						<ul>
+							<li> Property - float:, Value - left - the specified block element "floats" to the left and all other elements near ir will float away from the block </li>
+							<li> Property - float:, Value - right - the specified block element "floats" to the right and all other elements near ir will float away from the block </li>
+							<li> Property - float;, Value - none this option, specified block element "floats" to the left and all other elements near ir will float away from the block </li>
+						</ul>
+						<p> Wrapping Text around an element - we can wrap text around an element by using the float property in CSS </p>
+						<p> Background Image - we can specify a background image on any element by setting the location as specified in the url ("location") </p>
+						<p> CSS Background Color Property </p>
+						<ul>
+							<li> Property - background-color: - set color to a specific value Ex. red </li>
+							<li> Property - background-color: - set color in hex-notation Ex. #ff0000 </li>
+							<li> Property - background-color: - set color in values from 0-255 Ex. RGB (255,0,0) </li>
+							<li> Property - background-color: - set color in percentages from 0% to 100% Ex. RGB (100%,0%,0%) </li>
+							<li> Property - background-color: - inherit color from parent Ex. inherit </li>
+						</ul>
+						<p> CSS Background Image Property </p>
+						<ul> 
+							<li> Property - background-image:, Value - url("location") - set the background to the image selected by the url </li>
+							<li> Property - background-image:, Value - none - no background </li>
+							<li> Property - background-image:, Value - inherit - background will be the same as the parents
+						<p> Background Repeat - background image can be repeated by using the background-repeat propery in CSS, you can control how an image background should repeat in order to cover the whole area of a web page or the desired area </p>
+						<p> CSS Background Repeat Property </p>
+						<ul>
+							<li> Property - background-repeat:,Value - repeat - repeats background (default) </li>
+							<li> Property - background-repeat:, Value - repeat-x - repeats background horizontally </li>
+							<li> Property - background-repeat:, Value - repeat-y - repeats background vertically </li>
+							<li> Property - background-repeat:, Value - no repeat - do not repeat the background </li>
+							<li> Property - background-repeat:, Value - inherit - Follow the parent's repeat setting </li>
+						</ul>
+						<p> Background Position - background can be located where the image will be positioned on the web page by specifying in a certain value or keyword location </p>
+						<p> CSS Background Position Property </p>
+						<ul> 
+							<li> Property - background-position:, Value - x y for example : 100 px 50px or 20% 10% - Position is specified by the value of percentage </li>
+							<li> Property - background-position:, Value - for example: top left or center or bottom right or top right or bottom center - Keyword is used to set the position on the page </li>
+						</ul>
+						<p> Background Attachment - this property allows you to control how the background scrolls with the web page. There are three types: scroll, inherit, and fixed </p>
+						<p> CSS Background Attachment Property </p>
+						<ul>
+							<li> Property - background-attachment:, Value - scroll - background scrolls with document (default setting) </li>
+							<li> Property - background-attachment:, Value - inherit - follow parents attachment </li>
+							<li> Property - background-attachment:, Value - fixed - backgrouind is steady and does not follow scroll action </li>
+						</ul>
+						<p> Setting Margins - margins can be set in your webpage by using the margin property in CSS, you can use the values for the top, bottom, left, and right margins around an element </p>
+						<p> CSS Margin Property </p>
+						<ul>
+							<li> Property - margin-top:, Value - &lt;value&gt; - margin-top:10px </li>
+							<li> Property - margin-bottom:, Value - &lt;value&gt; - margin-bottom:10px </li>
+							<li> Property - margin-left:, Value - &lt;value&gt; - margin-left:5px </li>
+							<li> Property - margin-right:, Value - &lt;value&gt; - margin-right:5px </li>
+							<li> Property - margin:, Value - &lt;top&gt;, &lt;right&gt;, &lt;bottom&gt;, &lt;left&gt; - margin:15px
+						</ul>
+					<h4> Lesson 4</h4>
+					<p> Adding a Border - you can create a border, set its color, width of table, frame or element. YOu can create individual border sides by using border-left, border-right-width and border-top-style property </p>
+					<p> CSS Border Property </p>
+					<ul>
+						<li> Property - border-width:, Value - thin - border-width:thin; </li>
+						<li> Property - border-width:, Value - medium - border-width:medium; </li>
+						<li> Property - border-width:, Value - thick (all sides), &lt;value&gt; ex. 10px or 2em - border-width:thick; </li>
+						<li> border-top-width: &lt;value&gt; - sets the top border width </li>
+						<li> border-bottom-width: &lt;value&gt; - sets the bottom border width </li>
+						<li> border-right-width: &lt;value&gt; - sets the right border width </li> 
+						<li> border-left-width: &lt;value&gt; - sets the left border width </li>
+					</ul>
+					<p> Border Color - the border-color property allows you to specify the color of the border </p>
+					<p> CSS Border Color Property </p>
+					<ul>
+						<li> Property - border-color:, Value - color name - violet </li>
+						<li> Property - border-color:, Value - Hexadecimal value - #ffffff </li>
+						<li> Property - border-color:, Value - rgb (%) value - rgb (100%,0%,0%) </li>
+					</ul>
+					<p> Border Style - the border-style property allows you to specify the style of the Border </p>
+					<p> CSS Border Style Property </p>
+					<ul>
+						<li> Property - border-style:, Value - hidden </li>
+						<li> Property - border-style:, Value - dotted </li>
+						<li> Property - border-style:, Value - outset </li>
+						<li> Property - border-style:, Value - dashed </li>
+						<li> Property - border-style:, Value - inset </li>
+						<li> Property - border-style:, Value - none </li>
+						<li> Property - border-style:, Value - solid </li>
+						<li> Property - border-style:, Value - double </li>
+						<li> Property - border-style:, Value - groove </li>
+						<li> Property - border-style:, Value - ridged </li>
+					</ul>
+					<p> Padding - indicates the distance between the contents of a cell and the border around it. Padding in HTML works only on tables while the padding provided by CSS can be used on other elements as well as paragraphs, headings, images, etc. </p>
+					<p> CSS Padding Property </p>
+					<ul>
+						<li> Property - padding-top:, Value - &lt;value&gt; any number followed by px (size in pixels) or % (percent) - indicates the distance between the contents and the top border</li>
+						<li> Property - padding-bottom:, Value - &lt;value&gt; any number followed by px (size in pixels) or % (percent) - indicates the distance between the contents and the bottom border </li>
+						<li> Property - padding-left:, Value - &lt;value&gt; any number followed by px (size in pixels ) or % (percent) - indicates the distance between the contents and the left border </li>
+						<li> Property - padding-right:, Value - &lt;value&gt; any number followed by px (size in pixels) or % (percent) - indicates the distance between the contents and the right border </li>
+						<li> Property - padding:, Value - &lt;top&gt;, &lt;right&gt;, &lt;bottom&gt;, &lt;left&gt; number of pixels or number expressed as percent - indicates the distance between the contents and the border around it. The values, separated by spaces, indicate distance in clockwise direction starting from the top </li>
+					</ul>
+					<p> Table Background - background color can be added to a table using the background-color property in CSS </p>
+					<p> Table Style - styles can be applied to table cells such as highlights, color, adding banner and text alignment </p>
+					<p> Table Layout - &lt;table&gt; element can be used to layout your Web page </p>
+			</div> <br>
+				<h3> Quarter 4 </h3>
+				<h4> Lesson 1</h4>
+					<p> JavaScript </p>
+					<ul> 
+						<li> The most popular & widely used scripting language on the internet </li>
+						<li> Recognized & works in all major browsers </li>
+						<li> Developed by Brendan Eich of Notscape under the name Mocha, which was later renamed to LiveScript </li>
+						<li> Opened to Internet Explorer in 1996 </li>
+						<li> Enhances webpages and can be used to build video games </li>
+						<li> A trademark of the Oracle Corporation and is licensed for use to other entities like Mozilla Foundation </li>
+						<li> A client-side, high-level scripting, interpreted & object oriented </li>
+						<li> Designed to add interactivity and functionality to the Website. Thus making the contents more dynamic and the elements are enhanced </li>
+						<li> Case-sensitive </li>
+						<li> Semi-colons at the end if each statement are not required </li>
+					</ul> <br>
+					<p> What can JavaScript do? </p>
+					<ul>
+						<li> Can react to events (mouse clicks, and pre-loading of webpage that can lead to executing codes within JavaScript) </li>
+						<li> Can be used to validate data (Form Validation, a form requires use rinput instead of using server-side scripting. JavaScript can be used to validate it and thus save processing time) </li>
+						<li> Can be used to create cookies (used to retrieve information from a visitors computer. This can be used to monitor the visitors internet habit and preferences) </li>
+						<li> Can enhance a webpage </li>
+					</ul> <br>
+					<p> Features of JavaScript </p>
+					<ul>
+						<li> Supports all structured programming syntax in C </li>
+						<li> Has dynamic typing, the value of the variable is dependent on what the value was assigned to it even during run time, the type can still change </li>
+						<li> Can run locally in a Website, so interaction within the user and the site is faster or more responsive </li>
+						<li> Can detect user actions, such as mouse clicks, which HTML could not do alone </li>
+						<li> Can be combined with CSS to produce DHTML. DHTML can make site more flexible by adding effects such as message scrollers, mouse trails and falling snow </li>
+					</ul> <br>
+					<p> Characteristics of JavacScript </p>
+					<ul> 
+						<li> Lightweight programming language </li>
+						<li> Inserted into HTML pages </li>
+						<li> Supported by all modern web browsers </li>
+						<li> Easy to learn and encoder-friendly </li>
+						<li> Quick to download effects </li> 
+						<li> No need for any extra tools to write </li>
+						<li> License-free </li>
+						<li> Has a thriving and supportive online community of JavaScript developers and information resources </li>
+					</ul> <br>
+					<p> Disadvantages of JavaScript </p>
+					<ul>
+						<li> Some browsers do not support JS (Ex. PDA & mobile phones) </li>
+						<li> Any secret embedded in JS could be extracted by a determined adversary </li>
+						<li> JS and DOM (Document Object Model) provide potential for malicious authors to deliver scripts to run on a client computer via web </li>
+						<li> Website authors cannot perfectly conceal how thier JS operates because the code is sent to the client </li>
+						<li> Source codes that have been deliberately made hard to understand can be reverse engineered so your codes are still exposed to possible threat </li>
+					</ul> <br>
+					<p> How to start using JavaScript - &lt;script&gt;&lt;/script&gt; is used to connote JavaScript. We use the type attribute to define the scripting language and identify its version. To display an output in a web page, the document.write command should be used </p>
+				<br>
+				<h4> Lesson 2</h4>
+				<p> Where can you place Scripts? </p>
+				<ul>
+					<li> Head - whenever the scripts are placed here, you are assured that they will be pre-loaded, meaning the scripts will be executed before anyone triggers an event. Scripts are ideally placed here are for functions calls </li>
+					<li> Body - scripts that are placed here are executed when the page loads </li>
+				</ul>
+				<br>
+				<p> External JavaScript - External JavaScript files are helpful especially if you are using them to control different HTML files. There is no need to rewrite them all over again. Save the file having an extension of .js. To use the JavaScript file, all you have to do is use the src attribute and provide the destination of the file </p>
+				<p> The src attribute will point to the source of the JavaScript external file. Take note that the JavaScript file does not contain the opening and closing script tags. </p>
+				<p> There are times when you want to add a statement to explain a set of codes, or when we want to omit certain codes for debugging purposes, this can be done by inserting a comment. For single comments, you can use 2 back lash symbols; for multiple line or block comments, start with a /* and end with a */ </p>
+				<p> JavaScript Guidelines
+				<ol>
+					<li> Case sensitive - you must be careful in naming your variables. The variable myHome is not equal to MyHome. It is important to keep track of your variables so there wont be problems in calling variables, objects or functions. Unlike in Html, uppercase letters are not equivalent to lowercase letters in JavaScript </li>
+					<li> White Space - JavaScript ignores white space as long as it is within the line of the code. It is a good practice to use white spaces between expressions to make your codes easier to read </li>
+					<li> Breaking up of codes - You can break a code line by using a backslash (\). However, do not break the code in between commands or else it will not work properly </li>
+				</ol>
+				<br>
+				<h4> Lesson 3 </h4>
+				<p> Characteristics of JavaScript </p>
+				<ol>
+					<li> Interpreted Language - it is an interpreted language due to the fact that it requires a browser to run. JS was created to work together with HTML and requires a web browser in order to run. JS source code can easily be seen when you view the source code of a JS-enabled webpage </li>
+					<li> Scripting Language - scripting languages are treated like programming languages but they are normally created to perform simple repetitive tasks. They do not come with their own interfaces but they provide instructions to other programs on what to do. JS does not contain the program on how the whole webpage looks like, we can use it to change certain elements of thte webpage through the browser </li>
+					<li> Client-Side Scripting - there are basically 2 kinds of scripting for the web, client-side and server-side. The key difference between these scripts is the location to which they are executed. A server-side script is executed on the actual server machine that hosts the webpage while a client-side script is executed on the very machine that you are using </li>
+					<li> Object-Oriented Programming - another advantage of JS is that it presents to you many things as objects and lets you easily manipulate them. OOP is a programming style that treats every element in a system as an object. In OOP, each object has its associated functions called methods which are the things that objects know how to do </li>
+				</ol>
+				<p> The Key in Understanding JavaScript </p>
+				<ol> 
+					<li> Learn at an optimal pace and do a lot of practice </li>
+					<li> Understand the concepts of objects </li>
+				</ol>
+				<p> Objects are items that exist in the browser. The browser window, the page itself, the status bar, and the date and time stored in the browser are all objects </p>
+				<p> Methods are actions to be performed on or by an object. Methods also represent functions that are designed for specific purpose like doing math or parsing strings </p>
+				<p> Properties are an existing subsection of an object. It is also important to learn these basic concepts in programming </p>
+				<p> Event is something which happens or which is done such as loading a page, holding a mouse over a link or clicking a link. You can actually write scripts and set them to execute when a specific event occurs </p>
+				<p> Parameter is data or other objects which describe the characteristics of an object </p>
+				<p> Type, type of variable such as integer, string, floating point or Boolean </p>
+				<p> Type conversion is the act of converting a variable from 1 type to another </p>
+				<br>
+				<p> Commonly Used Properties and Methods </p>
+				<ol>
+					<li> Window - the window object is the main object. Many of the window-object properties are objects in their own right such as document, frame, and location. There is no need to write the object name, window, since it is understood </li>
+					<li> document - the document object is derived from the window object. It is the container for all HTML, HEAD and BODY objects associated within the HTML tags of the HTML documents. You need to write the object name to use these methods </li>
+					<li> Math - the math object provides the capability to perform math operations </li>
+					<li> Navigator - the navigator object determines which browser is running
+				</ol>
+				<br>
+				<p> Structure of the code snippet </p>
+				<ul>
+					<li> The JS is placed within the &lt;head&gt; tags of HTML, meaning JS is executed even before the &lt;body&gt; tags </li>
+					<li> Line 3-5, these are script tags taht tell that the lines of code within those tags are scripts. After closing the &lt;script&gt;tag, the browser will proceed with parsing normal HTML until it encounters another non-HTML script or instructions</li>
+					<li> Line 4 holds the actual JS code. The "document" object refers to the &lt;body&gt;tags of HTML while "write is a method of the document object. This means that you want JS to write the contents between the parenthesis and quotes to the HTML document </li>
+				</ul>
+				<p> Parsing is the process of analyzing data (usually a string of text) and converting it into a structured, internal format that the JavaScript engine can understand, manipulate and execute </p>
+				<br>
+				<p> Syntax Guides: Rules in JavaScript Syntax </p>
+				<ul>
+					<li> JS is case-sensitive. For example; if you called the function warning() but you typed Warning(), you'll encounter and error since the entry is incorrect. Another is the bgColor property. If you don't type it like this, you'll get an undefined results </li>
+					<li> JS is processed from top to bottom. The 1st one on the page is processed first while the script at the end is processed last. We can pre-load the script at the end is processed last. We can pre-load the script by placing it within the &lt;head&gt; tags. Elements of this script can be executed before any sother script embedded in the HTML </li>
+					<li> Quotes are used to tell the browser what it is to be displayed exactly as it is written in the script. Hence, don't place variables inside quotes; otherwise, the variable name will be displayed instead of the value assigned </li>
+					<li> Quotes may be single quote (') or double quote ("). Remember to use them consistently, especially when embedded within each other </li>
+					<li> You can add comments using "/ /" for a single line of comment or you may enclose your multiple-line comment between "/*" and "*/" </li>
+					<li> Use the symbol + to concatenate a string </li>
+					<li> Statements may contain a semicolon at the end of them. However, this is not necessary in JS unless there are multiple statemets in 1 line. In this case, you must separate multiple statements in a single line by using semicolon. But it is always good programming practice to use a semi colon to end a statement </li>
+				</ul>
+				<br>
+				<p> JavaScript Variables </p>
+				<p> Variable - a symbol representation denoting a quantity or expression </p>
+				<p> It represents a place where a quantity can be stored. It is a value that has the property being associated with another value </p>
+				<p> Container that contains a value, which can change as required </p>
+				<br>
+				<p> Data Types </p>
+				<ul>
+					<li> Character - any single character or symbol such as x, '@', "y", etc </li>
+					<li> String - a series of combination of characters like "somevariable" or "64kgold" </li>
+					<li> Integer - number of the set Z = {..., -2, -1, 0, 1, 2,...} </li>
+					<li> Float (or double) - any decimal number like 97.1 or -97.1 </li>
+					<li> Boolean - truth values. This can either be TRUE or FALSE </li>
+					<li> Function - set of instructions or arguments </li>
+					<li> Object - items that exist in the browser that once can manipulate </li>
+					<li> Array - a type of object that contains a set of values that are mapped into keys </li>
+					<li> Undefined - a variable that has not been given a value yet </li>
+					<li> Null - a variable that has been defined but has been assigned the value of null </li>
+				</ul> 
+				<br>
+				<p> Declaring Variables  - Variables are declared with a var statement. It is always good practice to pre-define your variables using var. If you declare a varialbe inside a function, it can be accessed anywhere within the function </p>
+				<p> Rules for Naming Variables </p>
+				<ul>
+					<li> Variables can contain any letter of the alphabet, digits 0-9, and the underscore character </li>
+					<li> There should be no spaces in between characters </li>
+					<li> It should not have punctuation characters </li>
+					<li> The first character of a variable name cannot be a digit </li>
+					<li> Variables names are case-sensitive. Hence firstname and Firstname are 2 different variables </li>
+				</ul>
+				<br>
+				<h4> Lesson 4 </h4>
+				<p> Events - actions that are triggered either by mouse click, function calls, keyboard strokes, loading of images, submitting an HTML form, etc. </p>
+				<p> Events are usually used in connection with functions. Functions will not work without a force that will trigger it. </p>
+				<br>
+				<p> List of Event Triggers </p>
+				<ul>
+					<li> onabort - the loading of an image is interrupted </li>
+					<li> onblur - an element loses focus </li>
+					<li> onchange - the user changes the content of a field </li>
+					<li> onclick - mouse click of an object </li>
+					<li> ondblclick - double mouse click on an object </li>
+					<li> onerror - an error occurs when loading a document or image </li>
+					<li> onfocus - an element gets focus </li>
+					<li> onkeydown - a keyboard key is pressed </li>
+					<li> onkeypress - a keyboard key is held down </li>
+					<li> onkeyup - a keyboard key is released </li>
+					<li> onload - a page or image is finished loading </li>
+					<li> onmousedown - a mouse button is pressed </li>
+					<li> onmousemove- a mouse is moved </li>
+					<li> onmouseout - the mouse is moved off an element </li>
+					<li> onmouseover - the mouse is over an element </li>
+					<li> onmouseup - A mouse button is pressed </li>
+					<li> onreset - the reset button is clicked </li>
+					<li> onresize - a window or frame is resized </li>
+					<li> onselect - text is selected </li>
+					<li> onsubmit - the submit button is clicked </li>
+					<li> onunload - the user exits the page </li>
+				</ul>
+				<br>
+				<p> onload and onunload - triggered when a user enters or exits a web page. The onload event can be used to check the web browser version type and version. The onload and onunload events can also be used to store and retrieve cookies. A cookie is a message given to a web browser </p>
+				<p> onfocus, onblur, and onchange - often used with the validation of fields in a form </p>
+				<p> onsubmit - used to validate all fields in the form before submitting it </p>
+				<p> onmouseover and onmouseout - usually used for animation purposes. Take for example, a button or link in a web page. When the mouse is over it, it will display a different image, however, when you remove the mouse, the button is set back to what it was </p>
+				<p> onclick - usually used to connect you to another webpage or to trigger an event call. Take for example a button in a webpage. If that button is pressed it will trigger a function that will call a pop-up button </p>
+				<br>
+				<p> Popup Boxes - windows that pop-out of your screen. They could be before a page is fully loaded, effect on an event on a page or before leaving a page. JavaScript has 3 kinds of popup boxes; alert box, user-input prompt box and confirm box. These popup boxes can be useful in warning the user, gathering user input or simply to verify something </p>
+				<p> Alert Box - usually used when you want to make sure that the user reads your message such as warning or a greeting. Syntax: alert("message"); </p>
+				<p> User-Input Prompt Box - usually used when you want data to be prompted first before the user can enter a page. The user will have to choose either "ok" or "cancel" to continue. If the user chooses "ok", the prompt box will return the encoded value, else, it will return null. Syntax: prompt("message","defaultvalue"); </p>
+				<p> Confirm Box - usually used when you want the user to verify or accept something. The user will have to choose either "ok" and "cancel". If "ok" was chose, the confirm box will return true; else, it will return false. Syntax: confirm("message"); </p>
+				<br>
+				<p> Variable - temporary storage of values and expressions. Expressions are formulae that use mathematical symbols and numbers or a way to assign values to a varaible. For example x=1+3 is an expression and the value of x will hold the sum of 1 + 3 which is 4 </p>
+				<p> Rules when declaring a varialbe </p>
+				<ul>
+					<li> Variable names are case sensitive, an uppercased variable such as "X" is different from a lowercase variable "x" </li>
+					<li> Variable names must begin with a letter or underscore </li>
+					<li> The rest of the name must consist of letters, numbers or underscores </li>
+					<li> Avoid naming varaibles using reserved words. Reserved words are words reserved by JavaScript for its own use </li>
+					<li> Variables can hold numbers, expressions or string literals </li>
+					<li> String literals are text enclosed in pairs of quotation marks. Numeric digits are inside the quotation marks will be considered as a string and will lose then its numeric value </li>
+					<li> If the characters are not enclosed in quotation marks, JS might interpret the characters as an object or a function </li>
+					<li> To declare a variable, use the keyword var then the variable name equal to its value/expression </li>
+					<li> JS variables are loosely typed, so data types are not required to be defined in advance. This feature is an advantage since it can adapt its data type from the kind of value assigned to it. It can be an integer, string Boolean, etc. It can change duing runtime; however, be careful in assigning values because if you make a mistake, it will be hard to detect such kind of errors </li>
+					<li> Boolean is a fundamental data type in programming that repreents 1 of 2 possible values: true or false. It is used to represent logical truth values, acting as the foundation for decision-making in code, such as determining which path a program should follow </li>
+					<li> JS uses the same arithmetic operations as in most programming languages, like C. An arithmetic operator is a symbol used to tell the expression what kind of operation will be done </li>
+				<p> Modulus is performed by the remainder operator (%), Increment by 1 is performed by ++, Decrement by 1 is performed by -- </p>
+					<li> The addition symbol can also be used to add strings or text values together, which is called a concatenation. However, if you add a string and a numerical value, the result will still be a string </li>
+					<li> Remember the order of precedence when dealing with expressions. Innermost parentheses come first, then the other parentheses are evaluated followed by multiplication, division, or modulus operation. The addition or subtraction symbol is taken into consideration last </li>
+				</ul>
+				<br>
+				<p> Comparison Statements - used to evaluate the quality or the difference between variables or values </p>
+				<ul>
+					<li> Operand - ==, Example - x==y, returns if x is equal to y </li>
+					<li> Operand - ===, Example - x===Y, returns if x is equal to y and the data are of the same type </li>
+					<li> Operand - !=, Example - x!=y, returns true if x is not equal to y </li>
+					<li> Operand - !==, Example - x!==y, returns true if x is not equal to y and or the data are not of the same type </li>
+					<li> Operand - >, Example - x>y, returns true if x is grater than y </li>
+					<li> Operand - &lt;, Example - x&lt;y, returns true if x is less than y </li>
+					<li> Operand - >=, Example - x>=y, returns true if x is greater than or equal to y </li>
+					<li> Operand - &lt;=, Example - x&lt;=y, returns true if x is less than or equal to y </li>
+				</ul>
+				<br>
+				<p> Logical operators - used to determine the logic between expressions, variables, or values. It is usually used by 2 or more expressions to satisy the needed conditions </p>
+				<ul>
+					<li> Operator - &&, Description - And - returns true if both expressions are true </li>
+					<li> Operator - ||, Description - Or - Returns true if at least 1 of the expression is true </li>
+					<li> Operator - !, Description - Not, returns true if x is not equal to y </li> 
+				</ul>
+				<br>
+				<p> Syntax for Conditional Statements: variablename=(condition)?value1:value2 </p>
+				<p> if statement - used to check if a specified condition is true </p>
+				<p> if-else statement - used to check if the condition is true and performs an action if the condition is false </p>
+				<p> if-else if.else statement - used to check if 1 or more blocks of code can be executed </p>
+				<p> switch statement - used if you want to select 1 of many blocks of code to be executed </p>
+		</section>
+		<section id="AP">
+			<h2> Quarter 4 AP </h2>
+			<div>
+				<h4> Lesson 1 </h4>
+				<p> Yugto ng Pamumuhay </p>
+				<ol>
+					<li> Pangangaso & Pangingisda </li>
+					<li> Pagpapastol </li>
+					<li> Pagtatanim </li>
+					<li> Handicraft <li> 
+					<li> Panahong Industriyal </li>
+				</ol>
+				<p> Pambansang Kaunlaran - estado ng bansa kung saan tinatamasa ng mga tao mula sa pinakamababang uri ng mga mamamayan ang nakakamanghang pagbabago sa ekonomiya at pamumuhay. Dito ang mga Likas na Yaman, Kapital, Yamang Tao, at Teknolohiya at Inobasyon </p>
+				<ul>
+					<li> Pagbabago </li>
+					<li> Pagsulong </li>
+					<li> Pag-unlad </li>
+					<li> Ebolusyon </li>
+				</ul>
+				<p> Pag-Unlad - progresibo & aktibong presyo
+				<ul>
+				<li> “Pagbabago mula sa mababa patungo sa mataas.” - (Merriam Webster) </li>
+				<li> “Isang progresibong & aktibong proseso.” - (Fajardo, 1994) </li>
+				<li> “Tumutukoy sa pag-angat, pagsulong, o paglago sa pangkalahatang aspeto ng pamumuhay.” - (Bon & Bon, 2015) </li>
+				</ul>
+				<br>
+				<p> 2 Magkaibang Konsepto ng Pag-unlad (Todaro & Smith, 2012): Tradisyunal at Makabago </p>
+				<ul>
+					<li> Tradisyunal - Ang pag-unlad bilang pagtatamo ng patuloy na pagtaas ng antas ng income per capita nang sa gayon </li>
+					<li> Makabago - Isinasaad na ang pag-unlad ay dapat kumatawan sa malawakang pagbabago sa buong sistemang panlipunan </li>
+				</ul>
+`				<p> Pagsulong - pag-usad tungo sa iyong layunin o goal </p>
+				<p> Ebolusyon - pagbabago sa mga katangian sa loob ng mahabang panahon </p>
+				<p> Mga palatandaan ng Pag-unlad </p>
+				<ul>
+					<li> Makatuwiran at daynamikong kaayusan ng panlipunan </li>
+					<li> Kasaganaan at Kasarinlan </li>
+					<li> Kalayaan sa kahirapan, hanapbuhay sa lahat, umaangat na istandard ng pamumuhay at mainam na uri ng buhay para sa lahat </li>
+					<li> Sapat na mga lingkurang panlipunan </li>
+					<li> Katarungan Panlipunan</li>
+				</ul>
+				<br>
+				<p> Sukatan ng Kaunlaran ng Bansa ayon sa United Nations (UN)</p>
+				<ul>
+					<li>Human Development Index (HDI) </li>
+					<li> Gross Domestic Product </li>
+					<li> Gross National Product </li>
+				</ul>
+				<br>
+				<p> Antas ng Kaunlaran ng Bansa </p>
+				<ul>
+					<li> Maunlad na bansa (Developed): Mga bansa na mataas na antas ng GDP, income per capita, at HDI </li>
+					<li> Umuunlad na Bansa (Developing): Mga bansang may kasalukuyan industriya; Hindi pantay ang antas ng agrikultura, GDP, income per capita at HDI </li>
+					<li> Papaunlad na Bansa (Underdeveloped): Mga bansa na kulang sa industriyalisasyon—mababang antas ng agrikultura, GDP, income per capita at HDI </li>
+				</ul>
+				<br>
+				<p>  Mga Kinakailangan Upang Maging Mapaunlad ang Bansa: </p>
+				<p> Mapanagutan: Tamang pagbabayad ng buwis </p>
+				<p> Makialam </p>
+				<p> Maabilidad: Bumuo o sumali sa kooperatiba </p>
+				<p> Pagnenegosyo </p>
+				<p> Makabansa: Pakikilahok sa pamamahala ng bansa, pagtangkilik sa mga produktong Pilipino </p>
+				<p> Maalam: Tamang pagboto, pagpapatupad at pakikilahok sa mga proyektong pangkaunlaran sa komunidad </p>
+				<br>
+				<p> Mga Tungkulin 
+				<ul>
+					<li> Suportahan ang ating pamahalaan </li> 
+					<li> Sundin & igalang ang batas </li>
+					<li> Alagaan ang ating kapaligiran </li>
+					<li> Tumulong sa pagpuksa sa korupsiyon & katiwalian sa pamahalaan </li>
+					<li> Maging produktibo, linangin, at gamitin ang sariling kakayahan at talento sa mga makabuluhang bagay </li>
+					<li> Tangkilikin ang mga produktong Pilipino </li>
+					<li> Magtipid ng enerhiya </li>
+					<li> Makilahok sa mga gawaing pansibiko </li>
+				</ul>
+				<h4> Lesson 2 </h4>
+					<p> Agrikultura - isang agham at sining na may kinalaman sa pagpaparami ng mga hayop at mga tanim o halaman. Ito’y may kaugnayan sa lahat ng gawain ng sangkot ang mga hayop at halaman <p>
+					<p> Ager - “Lupa” </p>
+					<p> Cultura - “Paglilinang” </p>
+				<p>Mga Gawaing Sektor ng Agrikultura </p>
+				<ul>
+					<li> Pagsasaka </li>
+					<li> Pangingisda </li>
+					<li> Paghahayupan </li> 
+					<li> Paggugubat/Pagtotroso </li>
+				</ul>
+				<br>
+				<p> Mga Gampanin </p>
+				<p> Gampanin ng Pagsasaka: Maraming mga pangunahing pananim ang bansa tulad ng palay, mais, niyog, tubo, saging, pinya, kape, mangga, tabako, & abaka. Tinatayang umabot ng ₱797.731 bilyon ang kabuuang kita mula sa pagsasaka. Ito’y nagmula sa mga produktong palay, mais, at iba pang pangunahing pananim ng Pilipinas
+				<p> Gampanin ng Paghahayupan: Ang sangay ng agrikultura na may kinalaman sa mga hayop na itinaas para sa karne, habila, gatas, itlog, o iba pang mga produkto. Kasama rito ang pang-araw-araw na pangangalaga, pumipili ng pag-aanak at pagpapalaki ng hayop
+				<p> Gampanin ng Pangingisda: Itinuturing ang Pilipinas bilang isa sa mga pinakamalaking tagatustos ng isda sa buong mundo. Samantala, ang pangingisda ay nauuri sa tatlo: Komersiyal, Munisipal, at Aquaculture. Bahagi din ng gawaing pangingisda ay ang panghuhuli ng hipon, sugpo, at pag-aalaga ng mga dagat na ginagamit sa paggawa ng gulaman
+				<p> Gampanin ng Paggugubat: Plywood, tabla, troso, veneer.
+				<br>
+				<p> Kahalagahan ng Agrikultura </p>
+				<ul>
+					<li> Nagpapasok ng dolyar sa ating bansa </li>
+					<li> Pinagkukunan ng sobrang manggagawa patungo sa ibang sektor ng ekonomiya </li>
+					<li> Nagkakaloob ng trabaho sa maraming Pilipino </li>
+					<li> Ito’y pinagmulan ng pagkain </li>
+					<li> Pinagkukunan ng hilaw na materyales na ginagamit ng industriya upang makabuo ng panibagong produkto </li>
+				</ul>
+				<p> Suliranin ng Agrikultura </p>
+				<ul> 
+					<li> Pagsasaka: paliit ng  lupa ng sakahan, paggamit ng bagong maka teknolohiya, kakulangan sa mga pasilidad at imprastraktura sa kabukiran, kakulangan ng suporta mula sa iba pang sektor, pagbibigay prayoridad sa sektor ng industriya pagdagsa ng dayuhang kalakal, at climate change </li>
+					<li> Pangingisda: kahirapan sa hanay ng mga mangingisda at mga mapanirang operasyon ng pangingisda (Hal: Dynamite Fishing) </li>
+					<li> Paghahayupan: mga peste o sakit </li>
+					<li> Paggugubat: mabilis na pagkaubos ng likas na yaman </li>
+				</ul>
+				<br>
+				<p> Mga Patakaran & Programa hinggil sa Pagpapaunlad sa Agrikulturang Sektor <p>
+				<ul>
+					<li> Panahon hindi Nasakop ang Pilipinas - ang mga sinaunang Pilipino ay napag alamang nakakapag-may-ari ng lupa sa pamamagitan ng pagiging unang nagtayo ng bahay, wala pa noong titulo o rights na matatawag, ang pinagbabasehan lang nila ay ang salita ng bawat isa bilang paggalang </li>
+					<li> Panahon ng Kastila - Encomienda System: Lupang gantimpala sa matapat na naglilingkod sa hari ng Espanya at mga Pilipinong loyal sa kanila </li>
+					<li> Panahon ng Amerikano - Binili 160,000 ektarya ng lupa mula sa mga prayle, Public Land Act ng 1902: Nakapagloob dito ang pamamahagi ng mga lupaing pampubliko sa mga pamilya na nagbubungkal ng lupa, Land Registration Act ng 1902: Sistemang Torrens, ang mga titulo ng lupa ay ipinatalang lahat, Batas Republika ng 1160: Nagtatag ng National Resettlement & Rehabilitation Administration (NARRA) </li>
+					<li> Panahon ng Kasarinlan - Batas Republika Bilang 1190 ng 1954: Nagbibigay proteksyon laban sa mga pang-aabuso, pananamantala at pandaraya ng mga may-ari ng lupa sa manggagawa, Agricultural Land Reform Code of 1963: Ito’y nagpalaya sa mabigat na trabaho; simula ng isang malawakang reporma sa lupa (Agosto 8, 1963), Atas ng Pangulo Bilang 2 ng 1972: Itinadhana ng kautusan na isailalim sa reporma sa lupa ang buong Pilipinas, Atas ng Pangulo Bilang 27: Lahat ng mga lupang sakahang natatamnan ng palay o mais nang lampas sa limit ng retensyong 7 ektarya bibilhin ng pamahalaan at ipapamahagi sa mga magsasakang walang lupa, Batas Republika Blg. 6657 ng 1988: “Comprehensive Agrarian Reform Law (CARL)”; Ipinamamahagi ng batas ang lahat ng lupang agrikultural anuman ang tanim nito sa mga walang lupang mapagsasakahan, pinahintulutan ng dating pangulo Corazon Aquino </li>
+				</ul>
+				<br>
+				<p> Nais Maisakatuparan ng Pamahalaan Upang Maiangat ang Kalagayang Pangkabuhayan ng mga Magsasaka Batay sa CARP 2003:
+				<ul>
+				<li> Pagtatayo ng bahay-ugnayan para sa mga magsasaka upang masigurong mayroon suportang maibibigay sa kanila </li>
+				<li> Pagtatayo ng gulayan para sa mga magsasaka </li>
+				<li> Pagsisiguro na ang mga anak ng mga magsasaka ay makapag-aral kaya itinayo ang Pangulong Diosdado Macapagal Agrarian Reform Scholarship Program </li>
+				<li> KALAHI Agrarian Reform Zones </li>
+				<li> Pangingisda: Fishery Research, Philippine Fisheries Code of 1998: Paglilimita ng pamahalaan at naglalayon ng wastong paggamit sa yamang tubig </li>
+				<li> Pagtotroso:CLASP, NIPAS, Sustainable Forest Management, Strategy (SFMS) </li>
+			<h4> Lesson 3 <h4>
+				<p> Industriya - pagpoproseso ng mga hilaw na materyales at paggawa ng mga produkto na kinakailangan para sa pampublikong pamilihan. Layunin ng Sektor ng Industriya: Maiproseso ang mga hilaw o sangkap na materyal upang makabuo ng mga produktong ginagamit ng tao <p>
+				<p> Subsektor ng Industriya </p>
+				<ul>
+				<li> Pagmimina (Mining)- pagkuha & proseso ng mga yamang mineral (metal, di-metal, o enerhiya) upang gawing tapos na produkto o kabahagi ng isang yaring kalakal, mismong produkto ang nagbibigay ng kita para sa bansa </li>
+				<li> Pagmamanupaktura (Manufacturing) - paggawa ng mga produkto sa pamamagitan ng manual labor o ng mga makina, nagkakaroon ng pisikal o kemikal na transpormasyon ang mga materyal o bahagi nito sa pagbuo ng mga bagong produkto </li>
+				<li> Konstruksyon (Construction) - kabilang dito ang mga gawaing tulad ng pagtatayo ng mga gusali, estruktura, at iba pang land improvements </li>
+				<li> Utilities - binubuo ng mga kompanyang ang pangunahing layunin ay matugunan ang pangangailangan ng mga mamamayan tulad ng tubig, kuryente, & gas </li>
+				</ul> 
+				<pre>
+					Kahalagahan ng Sektor ng Industriya sa Pambansang Kaunlaran
+						- Ito’y tumatanggap ng mga produkto mula sa sektor ng agrikultura & ng serbisyo mula sa sektor ng paglilingkod
+						- Ang pag-unlad ng sektor ng industriya ay nangangahulugang pagkakaroon ng mas-maraming trabaho para sa mga tao
+						- Ang mga produktong ineeksport ng sektor ng industriya ay nagpapasok ng dolyar sa bansa
+
+					Ang Pagkakaugnay ng Sektor ng Agrikultura at Industriya tungo sa Pag-unlad ng Kabuhayan
+						- Nagmumula sa agrikultura ang mga hilaw na sangkap na ginagamit sa pagbuo ng mga produkto ng industriya
+						- Ang mga sangkap ay nagkakaroon ng transpormasyon dahil sa mga lakas-paggawa ng mga manggagawa
+						- Ang mga ginagamit na traktora, sasakyang
+						- Makikita ang dami ng lakas-paggawa sa mga mamimili
+						- Ang agrikultura ang pinagmulan ng pagkain ng mga industriya na siyang tumutugon sa mga pagkaing kinakailangan ng tao
+						- Ang industriya ang nagbibigay ng malaking kontribusyon sa industriya
+
+					Mga Suliranin ng Sektor ng Industriya
+						- Pondo & Kompetisyon
+						- Paghina ng Lokal na Industriya
+						- Demand
+
+					Mga Patakarang Pang-ekonomiya na nakakatulong:
+						1. Filipino First Policy
+							- Ipinatupad ni dating Pangulong Carlos P. Garcia; bigyan higit na malaking partisipasyon ang mga industriyang Pilipino sa pamamahagi ng pinagkukunang yaman
+						2. Oil Deregulation Law (RA 8479)
+							- Nagbukas ng lubos na kalayaan at kapangyarihan ang mga negosyante sapagkat ang pamahalaan ay hindi nakikialam sa pagtatakda ng presyo, pag-aangkat, at pagluluwas ng mga produktong petrolyo,  at pagtatayo ng gasoline stations, depots, and refineries
+						3. Patakaran sa Microfinancing
+							- Serbisyong pampinansyal kung saan pinauutang ng mga bangko ang mga interesadong magsasaka at maliliit na mangangalakal ng puhunan upang magsimula ng negosyo
+
+					Patakaran sa Online Business
+						1. Online Shopping/Retailing
+						2. Online Intermediary Service
+						3. Online Advertisement / Classified Ads
+						4. Online Auction
+
+					Republic Act 1180 (Retail Nationalization Act of 1964)
+						- Ipinatupad ang 10 taong palugit na ibinigay sa mga dayuhang capitalist na isaayos ang kanilang mga negosyo 
+
+					Republic Act 8762 (Retail Trade Liberalization Act of 2000)
+						- Nagpawalang-bisa sa RA 1180
+						- Binuksan ang kalakalang pagtitingi sa mga dayuhan
+
+					Build-Operate Transfer (BOT)
+						- Binibigyan ng karapatang bumuo ng mga pasilidad sa kanilang mga sariling pondo at palakarin ito sa humigit-kumulang na 25 taon
+
+					Asset Privatization Trust (APT)
+						- Pangasiwaan ang nagbebenta ng mga korporasyong pagmamay-ari ng pamahalaan sa bribadong pagmamay-ari
+				</pre> 
+				
+			<h4> Lesson 4 </h4> 
+				<pre>
+					Sektor ng Paglilingkod
+						- Ang umaalalay sa buong yugto ng produksyon, distribusyon, kalakalan, at pagkonsumo ng mga produkto sa loob o labas ng bansa
+						- Kilala rin ito bilang tersarya o ikatlong sektor ng ekonomiya matapos ang agrikultura at industriya
+					
+					PORMAL NA SEKTOR SA ILALIM NG PAGLILINGKOD
+						1. Transportasyon, komunikasyon, at mga imbakan
+							- Mga serbisyong pampublikong sasakyan, mga paglilingkod ng telepono at mga pinapaupahang bodega
+						2. Kalakalan
+							- Pagpapalitan ng iba’t-ibang produkto at serbisyo
+						3. Pananalapi
+							- Serbisyong may kinalaman sa bangko, insurance, at pamumuhunan
+							- Nagbibigay ng tulong pinansyal gaya ng mga bangko, bahay-sanglaan, atbp
+							- Paupahang bahay at Real Estate
+							- Mga paupahan tulad ng mga apartment, mga developer ng subdivision, town house, at condominium
+						4. Paglilingkod ng Pampribado
+							- Lahat ng mga paglilingkod na nagmumula sa pribadong sektor ay kabilang dito
+						5. Paglilingkod ng Pampubliko
+							- Lahat ng paglilingkod na ipinagkakaloob ng pamahalaan
+
+
+					MGA AHENSIYANG TUMUTULONG SA SEKTOR NG PAGLILINGKOD
+						1. Department of Labor and Employment (DOLE)
+							- Pangangalaga sa kapakanan ng mga manggagawang Pilipino, pagtataguyod ng maayos na oportunidad sa trabaho, at regulasyon ng mga patakaran sa paggawa sa bansa
+						2. Overseas Workers Welfare Administration (OWWA)
+							- Tumitingin sa kapakanan ng mga Overseas Filipino Workers
+						3. Philippine Overseas Employment Administration (POEA)
+							- Isulong at paunlarin ang mga programa ukol sa paghahanapbuhay sa ibayong-dagat at pangalagaan ang kapakanan ng mga OFW
+							- Itinatag sa bisa ng Executive Order 797 (1982)
+						4. Technical Education and Skills Development Authority (TESDA)
+							- Hikayatin ang buong partisipasyon ng industriya, paggawa, mga lokal na pamahalaan, at mga institusyong teknikal at bokasyonal upang sanayin at paunlarin ang kasanayan ng mga manggagawa sa bansa
+							- Itinatag sa bisa ng R.A. 7796 (1994)
+						5. Professional Regulation Commission (PRC)
+							- Nangangasiwa at sumusubaybay sa gawain ng mga manggagawang propesyonal upang matiyak ang kahusayan sa paghahatid ng mga serbisyong propesyonal sa bansa
+						6. Commission on Higher Education (CHED)
+							- Nangangasiwa sa gawain ng mga pamantasan at kolehiyo sa bansa upang maitaas ang kalidad ng edukasyon sa mataas na antas
+
+
+					MGA BATAS NA NANGANGALAGA SA KARAPATAN NG MANGGAGAWA
+						1. Artikulo 94 - Holiday Pay
+							- Tumutukoy sa bayad ng isang manggagawa na katumbas ng isang araw na sahod kahit hindi pumasok sa araw ng pista opisyal.
+						2. Republic Act 6727 -  Wage Rationalization Act
+							- Nagsaad ng mga mandato para sa pagsasaayos ng pinakamababang pasahod o minimum wage
+						3. Artikulo 91-93 - Premium Pay
+							- Karagdagang bayad sa manggagawa sa loob ng walong oras na trabaho sa araw ng pahinga at special days
+						4. Artikulo 87 - Overtime Pay
+							- Karagdagang bayad sa pagtatrabaho na lampas sa 8 oras sa isang araw
+						5. Artikulo 86 - Night Shift Differential
+							- Karagdagang bayad sa pagtatrabaho sa gabi na hindi bababa sa 10% ng kanyang regular na sahod sa bawat oras na ipinagtrabaho sa pagitan ng 10PM - 6AM
+						6. Artikulo 96 - Service Charges
+							- Lahat ng manggagawa sa isang establishment na kumokolekta ng service charges ay may karapatan sa isang pantay o tamang bahagi sa 85% na kabuuang koleksiyon
+						7. Artikulo 95 - Service Incentive Leave
+							- Bawat manggagawa na naglilingkod nang hindi kukulangin sa isang taon ay dapat magkaroon ng karapatan sa taunang service incentive leave ng limang araw na may bayad
+						8. Republic Act 1161 - Maternity Leave
+							- Ang bawat nagdadalang-taong manggagawa na nagtratrabaho sa pribadong sektor, kasal man o hindi, ay makakatanggap ng maternity leave
+							- Kasama ito sa benepisyong katumbas ng isang 100% na humigit kumulang na araw ng sahod ng manggagawa na nakapaloob sa batas
+						9. Republic Act 8972 - Paternity Leave para sa mga solong magulang 
+							- Ipinagkaloob sa sinumang solong magulang o indibidwal na napag-iwanan ng responsibilidad ng pagiging magulang
+						10. Republic Act 8187 - Paternity Leave
+							- Maaaring magamit ng empleyadong lalaki sa unang apat na araw mula nang manganak ang legal na asawa na kaniyang kapisan
+							- Pakikipagpisan: obligasyon ng asawang babae at asawang lalaki na magsama sa isang bubong
+						11. Presidential Decree 851 - Thirteenth Month Pay
+							- Nagbibigay sa mga empleyado nang hindi lalagpas ng ika-24 ng Disyembre bawat taon
+						12. Presidential Decree 626 - Benepisyo sa Employees Compensation Program
+							- Isang compensation package sa mga manggagawa sa pampubliko at pambribadong sektor sakaling may kaganapang pagkakasakit na may kaugnayan sa trabaho
+
+					KAHALAGAHAN
+						- Tinitiyak na makakarating sa mga mamimili ang mga produkto mula sa mga sakahan o pagawaan
+						- Nagbibigay ng trabaho sa mga mamamayan
+						- Tinitiyak ang maayos na pag-iimbak, pagtitinda ng kalakal at iba pa
+						- Nagpapataas ng GDP ng bansa
+						- Nagpapasok ng dolyar sa bansa
+				</pre>
+			<h4> Lesson 5 </h4> 
+				<p> Impormal na Sektor - Ito ang sektor na walang pormal o salat sa mga dokumentong kailangan sa pagsasagawa ng gawaing pang-ekonomiya. Ang kanilang gawain ay hindi nakatala & hindi bahagi ng pambansang kita.“Hanap buhay na kailangan sa mga bansang papaunlad pa lamang o developing countries.” - W. Arthur Lewis </p>
+				<pre> 
+					Mga Anyo ng Impormal na Sektor
+						- Hindi Naka-rehistro
+						- Mga negosyo na walang kaukulang permiso mula sa pamahalaan (Ex: Sidewalk Vendors).
+						- Hindi Naka-tala
+						- Legal na negosyo ngunit hindi nagdedeklara ng tamang kita dahil sa hindi pagbibigay ng resibo.
+						- Ilegal
+						- Mga gawaing ipinagbabawal ng batas.
+
+					IBON Foundation
+						- Non-Governmental Organization. >Nagsaliksik sa mga usaping sosyal, politikal, at ekonomiko ng bansa.
+						- Ang impormal na sektor ay pamaraan upang magkaroon ng kabuhayan.
+
+					Mga Batas, Programa & Patakarang Pang-ekonomiya Kaugnay sa Impormal na Sektor
+						- Republic Act 8425 - Social Reform and Poverty Alleviation Act of 1997: > Itinatadhana ng batas na ito ang pagkilala sa impormal na sektor bilang isa sa mga disadvantaged sektor ng lipunang Pilipino na nangangailangan ng tulong sa pamahalaan
+						- Republic Act 9710 - Magna Carta of Women:
+								- Kumikilala ito sa ambag at kakayahan ng kababaihan para itaguyod ang pambansang kaunlaran
+						- Presidential Decree 442 - Philippine Labor Code:
+								- Pangunahing batas ng bansa para sa mga manggagawa
+						- Republic Act 7796 - Technical Education and Skills Development Act of 1994:
+								- Layunin ito na hikayatin ang kabuuang partisipasyon & pakikiisa ng iba't ibang sektor ng lipunan gaya ng industriya, paggawa, lokal na pamahalaan, teknikal at bokasyonal
+						- Republic Act 8282 - Social Security Act of 1997:
+								- Tungkulin ng estado na paunlarin, pangalagaan at itaguyod ang kagalingang panlipunan at seguridad ng mga manggagawa
+						- Republic Act 7875 - National Health Insurance Act of 1995:
+								- (Philhealth) na naglalayong mapagkalooban ang lahat ng mga mamamayang Pilipino ng isang maayos at sistematikong kaseguruhang pangkalusugan
+						- DOLE Integrated Livelihood Program (DILP):
+								- Ipinatupad ng DOLE na nauukol sa pangkabuhayan pangkaunlaran sa pamamagitan ng mga pagsasanay ng mga mamamayan partikular sa mga self-employed at mga walang sapat na hanapbuhay
+						- Self-Employment Assistance Kaunlaran Program (SEA-K):
+								- Pangkabuhayang programa ng DSWD na nagbibigay ng mga gawain & pagsasanay upang mapaunlad ng mga mahihirap na pamilya ang kanilang mga kasanayan at makapagsimula ng sariling negosyong pangkabuhayan
+						- Integrated Services for Livelihood Advancement of the Fisherfolks (ISLA):
+								- Para sa mga munisipalidad o bayan na ang pangunahing ikinabubuhay ay pangingisda
+						- Cash-for-Work Program (CWP)
+						- Programa ng DSWD:
+								- Sa ilalim nito ang mga biktima ng kalamidad ay bibigyan ng kabayaran kapalit ng serbisyong kanilang isasagawa o pagtulong sa panahon ng rehabilitasyon at rekonstruksiyon ng mga 2 nasalantang lugar
+
+					Katangian/Salik ng Impormal na Sektor:
+						- Ang gawain ay maaaring lamang isakatuparan kahit sa loob ng tahanan
+						- Mga gawaing pansibiko, pagkakawanggawa, & panrelihiyon
+						- Mga sari-sari stores, pagtitinda sa labas ng bahay o sidewalk, pagloko ng kalakal o serbisyo
+						- Ilegal na gawain, gaya ng pagnanakaw
+						- Makaligtas sa pagbabayad ng buwis sa pamahalaan
+						- Makaiwas sa masyadong mahaba & masalimuot na prosesong pakikipagtransaksiyon sa pamahalaan o “bureaucratic red tape”; sa aspektong ito’y pumasok ang labis na regulasyon ng pamahalaan
+						- Kawalan ng regulasyon mula sa pamahalaan na kung saan ang batas & programa ay hindi naitutupad nang maayos
+						- Makapaghanapbuhay nang hindi nangangailangan ng malaking kapital o puhunan
+						- Mapangibabawan ng matinding kahirapan.
+
+					Epekto sa Ekonomiya ng Impormal na Sektor:
+						- Pagbaba ng halaga ng nalilikom na buwis
+						- Paglaganap ng mga ilegal na gawain
+						- Banta sa kapakanan ng mga mamimili
+
+		<h4> Lesson 6 </h4>
+			<p> Patakarang Panlabas Tumutukoy sa palitan ng produkto at serbisyo sa pagitan ng mga bansa </p> 
+			<p> Eksport/Pagluluwas - Pagpapadala ng mga produkto at serbisyo sa ibang bansa. </p>
+			<p> Import/Pag-aangkat - Pagbili ng kalakal mula sa ibang bansa </p>
+			<pre>
+				Dahilan ng Kalakalang Panlabas
+					- Pagkakaiba sa Teknolohiya
+					- Ang bansa ay maaaring magkaiba sa lebel ng teknolohiya kaya’t ang mga ito’y nakikipagpalitan sa isa’t isa upang matamasa ang bunga nito.
+					- Pagkakaiba sa Pinagkukunang Yaman
+					- Ang mga bansang salat sa likas-yaman gaya ng Japan & Korea ay napipilitang mag-angkat ng produkto samantalang malaking kita ang dala ng kalakalang panlabas sa mga bansang mayroong malawak na pagkukunang-yaman.
+					- Pagkakaiba sa Panlasa
+					- Gawang imported & ang paniniwala na mas maganda ang kalidad nito kaysa sa gawang Pilipino.
+					- Pagkakaiba sa Halaga ng Produksyon
+					- Ang mga kompanya madalas ay pipili ng bansa kung saan mura ang labor, halaga ng mga salik, at kabuuang presyo ng produksiyon. 
+
+				Patakarang Nakakaapekto sa Kalakalang Panlabas:
+					1. Taripa/Tariff:
+						- Buwis sa mga produktong inaangkat. Maaring ipinipataw ito upang makalikom ng karagdagang pondo ang gobyerno ngunit kadalasan, naka-pagpapataas ito ng presyo at nakapagpababa ng benta ng inaangkat ng produkto
+						- Nagpapataw ng mataas na taripa ang gobyerno upang mapigil ang pagpasok ng dayuhang produktong kalaban ng lokal na produkto
+					2. -Kota:
+						- Maaring limitahan ang pagpasok ng mga kalabang produkto
+					3. Subsidy/Sabsidiya:
+						- Ito ang tulong na ibinibigay ng gobyerno upang bumaba ang halaga ng produksyon ng mga lokal na produkto
+
+				Batayan ng Kalakalang Panlabas
+					1. Absolute Advantage
+						- Ang isang bansa ay masasabing may ganito sa pagprodyus sa isang kalakal kung nakakalikha ito ng mas maraming bilang ng produkto gamit ang mas kaunting salik ng produksyon kumpara sa ibang bansa
+						- MAS MARAMING NALILIKHA SA MAS KAKAUNTING KAGAMITAN = ABSOLUTE O GANAP NA KALAMANGAN
+					2. Comparative Advantage
+						- Ang isang bansa ay masasabing may ganito kung ito’y magkakaroon ng espesyalisasyon sa paglikha ng kalakal
+						- MAS MABISA AT EPISYENTENG PAGGAWA O HINDI KAYA AY ESPESIYALISASIYON = KUMPARATIBANG KALAMANGAN
+					3. Balance of Trade (BOT)
+						- Tumutukoy sa kalagayan ng kabayaran ng pagluluwas & kabayaran sa pag- aangkat
+						- mayroong trade deficit kung mas mataas ang import sa export
+						- trade surplus naman kung mas mataas ang export sa import
+
+				Kabutihan ng Pakikipagkalakalan:
+					- Mas maraming produkto ang mapagpipilian sa pamilihan
+					- Napapataas nito ang kalidad ng mga produkto na mabibili sa pamilihan
+					- Nagkakaroon ng pagkakaunawaan ang mga mamamayan ng bansang nakikipagkalakalan
+					- Lumalawak ang pamilihan ng mga produkto sa bansa
+					- Di-kabutihan ng Pakikipagkalakalan:
+					- Nagiging palaasa ang mga mamamayan sa produktong imported
+					- Hindi nalilinang ang pagkamalikhain ng mga mamamayan dahil umaasa na lamang sila sa mga produktong gawa sa ibang bansa
+					- Pagkawala ng sariling pagkakakilanlan bunga ng pagpasok ng dayuhang kultura sa lipunan.
+
+				Association of Southeast Asian Nations (ASEAN)
+					- Itinatag noong Agosto 8, 1967; ang samahang ito’y naglalayong paunlarin ang ugnayan ng mga bansa sa Timog Silangang Asya
+				Layunin ng ASEAN:
+					- Maging ganap ang pagnanais na ito’y nagkaroon ng kasunduang tinawag na ASEAN Free Trade Area (AFTA) na nilagdaan noong Enero 28, 1992 sa Singapore.
+					- Ito’y nakabatay sa konsepto ng CEPT
+				Common Effective Preferential Tariff (CEPT): programang nagsusulong ng pag-aalis ng taripa & quota upang maging ganap ang pagdaloy ng produkto sa mga bansang kasapi ng ASEAN
+
+				World Trade Organization
+					- Pormal na pinasinayaan at nabuo noong Enero 1, 1995
+					- Ito’y kinikilala bilang samahang namamahala sa pandaigdigang patakaran ng sistemang kalakalan o global trading system sa pagitan ng mga kasaping estado o member states
+					- Sa kasalukuyan, ito ay binubuo ng 160 bansang kasapi
+				Layunin ng WTO:
+					- Pagsusulong ng isang maayos & malayang kalakalan sa pamamagitan ng pagpapababa sa mga hadlang sa kalakalan o trade barriers
+					- Pagkakaloob ng mga plataporma para sa negosasyon & nakahandang magbigay tulong-teknikal & pagsasanay para sa mga papaunlad na bansa o developing countries
+
+				Asia-Pacific Economic Council (APEC)
+					- Itinatag noong Nobyembre 1989 & ang punong himpilan nito ay matatagpuan sa Singapore
+					- Ito’y isang samahang may layuning isulong ang kaunlarang pang- ekonomiya & katiwasayan sa rehiyong Asia-Pacific kaugnay na rin ng pagpapalakas sa mga bansa & pamayanan nito
+				Layunin ng APEC:
+					- Liberalisasyon ng pakikipagkalakalan at pamumuhunan
+					- Pagpapabilis & pagpapadali ng pagnenegosyo
+					- Pagtutulungang pang-ekonomiya at teknikal
+			</pre>
+			</div>
+		</section>
+		<h2> Activities </h2>
+		<div>
+			<h3> Quarter 3 </h3>
+			<h4> VPOP </h4>
+			<img src="VPOP2.JPG" width="500" height="320">
+			<p> Our VPOP was a good one, we had a lot of practices which were both tiring and difficult, but we managed in the end and delivered our performance.
+			<br>
+			<h4> Math Garden </h4>
+			<img src="Math Garden.JPG" width="500" height="320">
+			<p> What I can say for our Math Garden, being one of the people who contributed to it, is that, despite being difficult, we had a good time while slowly but surely completing the project.
+			And having fun while doing a project to me, is something to be proud of.
+			<br>
+			<h4> Math Idol </h4>
+			<video width="500" height="320" controls>
+				<source src="Math Idol.mp4" type="video/mp4">
+			</video>
+			<p> A good event, a bit similar to BOTB but overall, just a good event showcasing the talented math individuals.
+		</div>
+		<div>
+			<h3> Quarter 4 </h3>
+			<h4> Street Dance </h4>
+			<img src="Sreet dance.JPG" width="500" height="320">
+			<p> A nice event that showcases how creative students are..
+			<br>
+			<h4> Folk Dance </h4>
+			<img src="Folk dance.JPG" width="500" height="320">
+			<p> An event that showcases how good a learner can follow instructions in order to deliver a clean and organized dance.
+			<br>
+			<h4> Battle of the Bands (BOTB) </h4>
+			<img src="BOTB.JPG" width="500" height="320">
+			<p> Despite not being there, you can immediately tell that each band performed amazingly, and I really regret not being able to experience it. </p>
+		</div>
+		<h2> Noli Me Tangere </h2>
+			<p> My thoughts on our Noli Me Tangere play is that, despite it being a difficult play with lots of practices, in the end, we managed to deliver a play that surpassed all of our expectations, and we are proud of it. </p>
+			<p> https://drive.google.com/file/d/1cfsBDAetY4xTmfnfatI3OKZh1WiUWAc1/view?fbclid=IwY2xjawQbbhxleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAEwAAEe0Pmo1g58zFNat4Ag_0M5F-AOuIbdjDo6KeXzX1FQSMNwnoP0XGRnjbVo7GI_aem_hfUbDr6ifrSlajc1PKOUXw </p>
+	</section>
+    </body>
+    </html>

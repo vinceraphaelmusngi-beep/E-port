@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head><title>Float </title></head>
+<style type="text/css">
+body {font-family:Arial;}
+h1 {text-align:center; color:#333399;}
+h2 {text-align:center; color:violet;}
+div {padding:10px; margin:5px;}
+img {margin:10px; float:left;}
+</style>
+<body>
+<h1> The fox and the Grapes </h1>
+<div>
+<img src="fox.png">
+<h2> Paragraph 1 </h2>
+<p><font size="4">One day the fox was very hungry. He searched everywhere for food. At lat, the fox went in a vineyard. He saw some bunches of grapes hanging from the vines. </font></p><br><br><br>
+<div>
+<img src="foxgrapes.png">
+<h2> Paragraph 2 </h2>
+<p><font size="4"> He tried to reach them but they were to high. He jumped again and again but could not reach them. </font></p><br><br><br>
+<div>
+<img src="foxtired.png">
+<h2> Paragraph 3 </h2>
+<p><font size="4"> At last he got tired and said, "these grapes are sour, and I don't want them." Then the fox ran away. </font></p>
+</body>
+</html>
+
